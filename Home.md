@@ -5,6 +5,7 @@ Add The Name Of the Soccer Team:
 Add Where you Predict The Soccer Team Will Finish In The League:
 Add The Name of Your Favourite Player On This Team:
 These fields were thought by myself as I though those are the three main features that a fan would know and want to know about their chosen football team.
+All information that is talked about on the home page was taken and referenced in the comment @https://zululion.com/blog/2022/06/24/top-10-best-players-premier-league/
 when fields are entered, I have created a add to database button and chosen a green color for that box to add some more color to my webpage.
 When the user clicks add to database their inputs are added to the mogo DB and then that returns the information entered to my next page which is titled as inputs.
 User then clicks inputs and is greeted by a welcome notification explaining that there inputted data is below. Then the user can see the name of the football club they have entered followed by a separate box which includes player: and the player they entered and then Position: and the position they thought the chosen club would finish. I styled this so it would be simplistic for the user to use, and they can clearly see the soccer club above and then the two other fields in a separate box below their named soccer club.
